@@ -42,6 +42,8 @@ In the literatures it can be found some research about recommendations of WIM da
 
 But despite these information in these research, it should exist some document more objective and specific about data structure and (open) format recommendations. Additionally, this data should be stored in open repositories to can be read by anyone.
 
+With these initial data template, any new research can be start up with less unnecessary rework.
+
 > WIM data are mostly sensitive data and have some monetary value (for road owners, the governments or the WIM system owners). Therefore these stakeholders may refrain these data dissemination. How do you overcome this?
 
 The goal of this study is not present a definitive solution to some posible intention of stakeholders to refrain the WIM data dissemination. Instead, this study aims to show the importance and benefits of WIM data dissemination. Some comparison to medical research in USA will be used to show how can be posible to achieve these goals.
