@@ -38,8 +38,9 @@ This work is being done in Internet open repositories, so has no a specific coun
 
 > The idea of having a common structure for WIM data is not new (project FiWi, other US projects). Please start the paper with a literature review and explain what is original in your approach. 
 
-In the literatures it can be found some research about recommendations of WIM data structures and formats, like "Cleaning Weigh-in-Motion Data: Techniques and Recommendations" (Enright and OBrien, 2011)
- and in the final report of COST 323 (Jacob, OBrien and Jehaes, 2002), in the Section 12 and Appendix IV, where some aspects about data storage, processing, transmission and standard format is presented.
+In the literatures it can be found some research about recommendations of WIM data structures and formats, like "Cleaning Weigh-in-Motion Data: Techniques and Recommendations" (Enright and OBrien, 2011) and in the final report of COST 323 (Jacob, OBrien and Jehaes, 2002), in the Section 12 and Appendix IV, where some aspects about data storage, processing, transmission and standard format is presented.
+
+But despite these information in these research, it should exist some document more objective and specific about data structure and (open) format recommendations. Additionally, this data should be stored in open repositories to can be read by anyone.
 
 > WIM data are mostly sensitive data and have some monetary value (for road owners, the governments or the WIM system owners). Therefore these stakeholders may refrain these data dissemination. How do you overcome this?
 
